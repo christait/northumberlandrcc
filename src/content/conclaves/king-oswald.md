@@ -1,15 +1,15 @@
 ---
-name: "King Oswald Conclave"
+name: King Oswald Conclave
 number: 316
-consecrated: "30 April 1977"
-meetingPlace: "Masonic Hall, John Street, Ashington, NE63 0SE"
-town: "Ashington"
-meetingDates: "Third Monday in February, October and December"
-meetingTime: "6.30 pm"
-enthronement: "December"
+consecrated: 30 April 1977
+meetingPlace: Masonic Hall, John Street, Ashington, NE63 0SE
+meetingDates: Third Monday in February, October and December
+meetingTime: 6.30 pm
+town: Ashington
+enthronement: December
 members: 21
-recorder: "R. N. Brewis"
-recorderEmail: "richbrewis@talktalk.net"
+recorder: R. N. Brewis
+recorderEmail: rnbrewis@outlook.com
 order: 316
 ---
 
