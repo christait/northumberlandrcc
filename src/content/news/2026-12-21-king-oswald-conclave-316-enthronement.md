@@ -2,7 +2,7 @@
 title: King Oswald Conclave 316 Enthronement
 date: 2026-12-21T18:30:00.000+00:00
 summary: "\n"
-image: /uploads/a56c9bc7-a823-48c7-b9c2-fdec7732dc82.jpg
+image: /uploads/edc9bae4-ce0a-4667-b650-0da802da35fd.jpg
 draft: false
 ---
 The annual enthronement meeting of King Oswald Conclave 316 took place on Monday the 21st December where Most Puissant Knight Andrew Charles Jennings was expertly enthroned as Sovereign by Most Puissant Knight Chris Tait the out going Sovereign. Andrew then proceeded to expertly install Eminent Knight Paul McKay as Viceroy. 
