@@ -1,7 +1,7 @@
 ---
 name: Paul McKay
-rank: W. Kt.
+rank: Em. Kt.
 role: Divisional Recorder
-photo: /uploads/recorder3.png
+photo: /uploads/recorder.jpg
 order: 5
 ---
